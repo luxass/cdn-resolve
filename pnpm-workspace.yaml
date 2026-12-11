@@ -11,11 +11,11 @@ catalogs:
     oxfmt: 0.79.0
     oxlint: 1.94.0
     publint: 0.3.25
-    tsdown: 0.23.7
+    tsdown: 0.23.8
     typescript: 7.0.2
 
   test:
     vitest: 5.1.0
 
   types:
-    "@types/node": 24.19.2
+    "@types/node": 24.19.4
